@@ -195,7 +195,7 @@ It includes four panels:
 
 ## 👤 Author
 
-**Lucky Shinde**
+**Lalit Shinde**
 - Tableau Public: [lucky.shinde](https://public.tableau.com/app/profile/lucky.shinde)
 - GitHub: [lucky.shinde](https://github.com/shindelucky40-cmyk)
 
